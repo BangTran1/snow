@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gửi Tuyết... ❄️</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="snowfall"></canvas>
+    
+    <div class="container">
+        <!-- Main Card -->
+        <div class="glass-card fade-in" id="mainCard">
+            <div class="greeting">
+                <h1 class="title">Chào Tuyết!</h1>
+                <p class="subtitle" id="timeGreeting">Chúc em một ngày mới thật bình yên.</p>
+            </div>
+            
+            <div class="message-box fade-in delay-1">
+                <i class="fa-solid fa-envelope-open-text icon-float"></i>
+                <h3 class="section-title">Lời nhắn hôm nay</h3>
+                <p id="dailyMessage" class="dynamic-text">Anh mong nụ cười luôn ở trên môi em.</p>
+                <button class="btn-refresh" id="newMessageBtn"><i class="fa-solid fa-wand-magic-sparkles"></i> Lời nhắn khác</button>
+                <br><br>
+                <button class="btn-refresh" id="enableNotificationsBtn" style="background: linear-gradient(45deg, rgba(236, 64, 122, 0.2), rgba(240, 98, 146, 0.4)); border-color: rgba(240, 98, 146, 0.5);"><i class="fa-solid fa-bell"></i> Bật thông báo mỗi ngày</button>
+            </div>
+
+            <div class="reminders-box fade-in delay-2">
+                <h3 class="section-title"><i class="fa-solid fa-clipboard-list"></i> Nhắc nhở nhỏ cho em</h3>
+                <ul class="reminder-list" id="reminderList">
+                    <!-- Reminders will be inserted here by JS -->
+                </ul>
+            </div>
+            
+            <div class="footer fade-in delay-3">
+                <p class="signature">Luôn ở đây chờ em.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script imported -->
+    <script src="script.js"></script>
+</body>
+</html>
